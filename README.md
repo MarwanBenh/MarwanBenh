@@ -1,20 +1,22 @@
-## Bonjour, je suis Marwan 👋
+## Hi, I'm Marwan 👋
 
-Membre de l'équipe **Insider**, organisme de coaching, depuis 2026.
-J'y conçois les outils et les automatisations qui font tourner l'équipe au quotidien.
+**Head of Tech & Operations at [Insider](https://github.com/insider-coaching)** · Paris, remote
 
-### Ce que j'ai fait chez Insider
+I build the systems that run Insider's operations, at the intersection of tech and business.
+I start from a business problem, then build the technical solution that solves it and scales.
 
-- **Organisation du travail de l'équipe sur GitHub** : création de l'organisation, rangement des projets, règles communes et guides pour une équipe non technique.
-- **Travail avec l'IA (Claude)** : mise en place d'une méthode où chaque avancée est enregistrée et partagée automatiquement ; installation d'un nouvel ordinateur en une seule phrase.
-- **Automatisations** : sauvegarde et documentation de plus de 30 automatisations (inscriptions, envois, suivi des élèves) sur Make et en tâches planifiées.
-- **Outil de suivi pour les élèves** : remise en route et maintenance de ses tâches automatiques et de sa mise en ligne.
-- **Documentation** : guides et fiches d'une page pour que chacun sache travailler seul.
+### What I've built at Insider
 
-### Outils
+- **End-to-end client pipeline**: form, contract, payment and onboarding automated on Make, with API and webhook integrations. What used to be manual admin work now runs on its own.
+- **Student lifecycle**: onboarding from access provisioning to personalized schedules, so every student gets a smooth start and the team stays focused on coaching.
+- **Tools & data**: internal tools and databases (Supabase, Notion) structured so the business tracks leads, clients and payments reliably.
+- **AI-assisted team workflow**: set up the team's GitHub organization and a Claude-based way of working where every step is saved and shared automatically, built for a non-technical team.
+- **Reliability**: 30+ automations backed up and documented; scheduled jobs and deployment of the student tracking tool kept running.
 
-GitHub · Claude · Make · Notion · Supabase · Vercel
+### Stack
+
+Make · Supabase · Notion · Jotform · REST APIs · GitHub · Claude · Vercel
 
 ---
 
-*Le code et les documents d'Insider sont privés. Ce profil résume mon rôle ; je peux en parler plus en détail en entretien.*
+<sub>Insider's code and documents are private. This profile summarizes my role; happy to go into detail in an interview.</sub>
